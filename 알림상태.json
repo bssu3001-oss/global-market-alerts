@@ -50,13 +50,13 @@
     }
   },
   "^GSPC": {
+    "rsi_rebound": {
+      "active": true,
+      "last_fired": "2026-11-30"
+    },
     "vix": {
       "active": false,
       "last_fired": "2026-11-26"
-    },
-    "rsi_rebound": {
-      "active": false,
-      "last_fired": "2026-11-24"
     },
     "rsi_oversold": {
       "active": false,
@@ -98,21 +98,21 @@
     }
   },
   "VNM": {
+    "drop": {
+      "active": true,
+      "last_fired": "2026-11-30"
+    },
     "drawdown15": {
       "active": true,
       "last_fired": "2026-11-17"
     },
     "rsi_rebound": {
-      "active": true,
+      "active": false,
       "last_fired": "2026-11-24"
     },
     "rsi_oversold": {
       "active": false,
       "last_fired": "2026-11-23"
-    },
-    "drop": {
-      "active": false,
-      "last_fired": "2026-09-14"
     },
     "break200_down": {
       "active": false,
