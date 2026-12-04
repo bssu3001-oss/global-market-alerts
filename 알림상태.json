@@ -98,13 +98,13 @@
     }
   },
   "VNM": {
-    "rsi_oversold": {
-      "active": true,
-      "last_fired": "2026-12-04"
-    },
     "drawdown15": {
       "active": true,
       "last_fired": "2026-11-17"
+    },
+    "rsi_oversold": {
+      "active": true,
+      "last_fired": "2026-12-04"
     },
     "drop": {
       "active": false,
