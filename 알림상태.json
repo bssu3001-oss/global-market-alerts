@@ -51,7 +51,7 @@
   },
   "^GSPC": {
     "break200_down": {
-      "active": true,
+      "active": false,
       "last_fired": "2026-12-07"
     },
     "rsi_rebound": {
@@ -98,6 +98,10 @@
     }
   },
   "VNM": {
+    "rsi_rebound": {
+      "active": true,
+      "last_fired": "2026-12-08"
+    },
     "drawdown15": {
       "active": true,
       "last_fired": "2026-11-17"
@@ -109,10 +113,6 @@
     "drop": {
       "active": false,
       "last_fired": "2026-11-30"
-    },
-    "rsi_rebound": {
-      "active": false,
-      "last_fired": "2026-11-24"
     },
     "break200_down": {
       "active": false,
