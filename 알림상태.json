@@ -50,6 +50,10 @@
     }
   },
   "^GSPC": {
+    "drop": {
+      "active": true,
+      "last_fired": "2026-12-11"
+    },
     "break200_down": {
       "active": false,
       "last_fired": "2026-12-07"
@@ -63,10 +67,6 @@
       "last_fired": "2026-11-26"
     },
     "rsi_oversold": {
-      "active": false,
-      "last_fired": "2026-11-20"
-    },
-    "drop": {
       "active": false,
       "last_fired": "2026-11-20"
     }
