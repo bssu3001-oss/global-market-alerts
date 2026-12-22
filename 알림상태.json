@@ -76,13 +76,13 @@
       "active": true,
       "last_fired": "2026-12-03"
     },
+    "rsi_rebound": {
+      "active": true,
+      "last_fired": "2026-12-22"
+    },
     "rsi_oversold": {
       "active": false,
       "last_fired": "2026-12-16"
-    },
-    "rsi_rebound": {
-      "active": false,
-      "last_fired": "2026-11-27"
     },
     "drop": {
       "active": false,
@@ -98,6 +98,14 @@
     }
   },
   "VNM": {
+    "drop": {
+      "active": true,
+      "last_fired": "2026-12-22"
+    },
+    "rsi_oversold": {
+      "active": true,
+      "last_fired": "2026-12-22"
+    },
     "drawdown15": {
       "active": true,
       "last_fired": "2026-11-17"
@@ -105,14 +113,6 @@
     "rsi_rebound": {
       "active": false,
       "last_fired": "2026-12-08"
-    },
-    "rsi_oversold": {
-      "active": false,
-      "last_fired": "2026-12-04"
-    },
-    "drop": {
-      "active": false,
-      "last_fired": "2026-11-30"
     },
     "break200_down": {
       "active": false,
