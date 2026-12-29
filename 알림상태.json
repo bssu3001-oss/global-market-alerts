@@ -51,7 +51,7 @@
   },
   "^GSPC": {
     "break200_up": {
-      "active": true,
+      "active": false,
       "last_fired": "2026-12-28"
     },
     "rsi_rebound": {
@@ -102,13 +102,13 @@
     }
   },
   "VNM": {
-    "drawdown15": {
-      "active": true,
-      "last_fired": "2026-11-17"
-    },
     "rsi_oversold": {
       "active": true,
       "last_fired": "2026-12-22"
+    },
+    "drawdown15": {
+      "active": true,
+      "last_fired": "2026-11-17"
     },
     "drop": {
       "active": false,
